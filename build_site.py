@@ -9,5 +9,8 @@ page=(ROOT/'website/template.html').read_text(encoding='utf-8').replace('__BENCH
 (ROOT/'docs/index.html').write_text(page,encoding='utf-8')
 (ROOT/'docs/web').mkdir(exist_ok=True)
 (ROOT/'docs/web/index.html').write_text(page,encoding='utf-8')
+(ROOT/'index.html').write_text(page,encoding='utf-8')
+(ROOT/'web').mkdir(exist_ok=True)
+(ROOT/'web/index.html').write_text(page,encoding='utf-8')
 (ROOT/'docs/.nojekyll').touch()
 print('Built docs/index.html')
