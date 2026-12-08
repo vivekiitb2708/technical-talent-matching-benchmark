@@ -1,0 +1,6 @@
+Excerpt from original local unittest execution (full log in the downloadable project ZIP):
+
+----------------------------------------------------------------------
+Ran 100 tests in 0.135s
+
+OK

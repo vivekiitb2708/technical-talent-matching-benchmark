@@ -1,0 +1,912 @@
+[
+  {
+    "id": "P01-starter",
+    "title": "Frontend Engineer / starter",
+    "domain": "frontend",
+    "level": "junior",
+    "target_level": "junior",
+    "years": 0.5,
+    "skills": {
+      "JavaScript": "supported",
+      "React": "claimed"
+    },
+    "portfolio": [
+      "Introductory project"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P01-practitioner",
+    "title": "Frontend Engineer / practitioner",
+    "domain": "frontend",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "JavaScript": "supported",
+      "React": "supported",
+      "HTML/CSS": "supported",
+      "TypeScript": "supported",
+      "Accessibility": "claimed"
+    },
+    "portfolio": [
+      "Implemented a domain project",
+      "Maintained tests and documentation"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P01-lead",
+    "title": "Frontend Engineer / lead",
+    "domain": "frontend",
+    "level": "senior",
+    "target_level": "senior",
+    "years": 7,
+    "skills": {
+      "JavaScript": "supported",
+      "React": "supported",
+      "HTML/CSS": "supported",
+      "TypeScript": "supported",
+      "Accessibility": "supported",
+      "Testing": "supported"
+    },
+    "portfolio": [
+      "Delivered a domain system",
+      "Led design review and mentoring"
+    ],
+    "leadership": true
+  },
+  {
+    "id": "P01-keyword-heavy",
+    "title": "Frontend Engineer / keyword-heavy",
+    "domain": "frontend",
+    "level": "mid",
+    "target_level": "mid",
+    "years": null,
+    "skills": {
+      "JavaScript": "claimed",
+      "React": "claimed",
+      "HTML/CSS": "claimed",
+      "TypeScript": "claimed",
+      "Accessibility": "claimed",
+      "Testing": "claimed"
+    },
+    "portfolio": [],
+    "leadership": false
+  },
+  {
+    "id": "P01-partial",
+    "title": "Frontend Engineer / partial",
+    "domain": "frontend",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "JavaScript": "supported",
+      "TypeScript": "supported"
+    },
+    "portfolio": [
+      "Partial domain prototype"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P02-starter",
+    "title": "Backend Engineer / starter",
+    "domain": "backend",
+    "level": "junior",
+    "target_level": "junior",
+    "years": 0.5,
+    "skills": {
+      "Python": "supported",
+      "REST APIs": "claimed"
+    },
+    "portfolio": [
+      "Introductory project"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P02-practitioner",
+    "title": "Backend Engineer / practitioner",
+    "domain": "backend",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Python": "supported",
+      "REST APIs": "supported",
+      "SQL": "supported",
+      "Django": "supported",
+      "PostgreSQL": "claimed"
+    },
+    "portfolio": [
+      "Implemented a domain project",
+      "Maintained tests and documentation"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P02-lead",
+    "title": "Backend Engineer / lead",
+    "domain": "backend",
+    "level": "senior",
+    "target_level": "senior",
+    "years": 7,
+    "skills": {
+      "Python": "supported",
+      "REST APIs": "supported",
+      "SQL": "supported",
+      "Django": "supported",
+      "PostgreSQL": "supported",
+      "Docker": "supported"
+    },
+    "portfolio": [
+      "Delivered a domain system",
+      "Led design review and mentoring"
+    ],
+    "leadership": true
+  },
+  {
+    "id": "P02-keyword-heavy",
+    "title": "Backend Engineer / keyword-heavy",
+    "domain": "backend",
+    "level": "mid",
+    "target_level": "mid",
+    "years": null,
+    "skills": {
+      "Python": "claimed",
+      "REST APIs": "claimed",
+      "SQL": "claimed",
+      "Django": "claimed",
+      "PostgreSQL": "claimed",
+      "Docker": "claimed"
+    },
+    "portfolio": [],
+    "leadership": false
+  },
+  {
+    "id": "P02-partial",
+    "title": "Backend Engineer / partial",
+    "domain": "backend",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Python": "supported",
+      "Django": "supported"
+    },
+    "portfolio": [
+      "Partial domain prototype"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P03-starter",
+    "title": "Full-Stack Engineer / starter",
+    "domain": "fullstack",
+    "level": "junior",
+    "target_level": "junior",
+    "years": 0.5,
+    "skills": {
+      "JavaScript": "supported",
+      "React": "claimed"
+    },
+    "portfolio": [
+      "Introductory project"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P03-practitioner",
+    "title": "Full-Stack Engineer / practitioner",
+    "domain": "fullstack",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "JavaScript": "supported",
+      "React": "supported",
+      "REST APIs": "supported",
+      "Node.js": "supported",
+      "SQL": "claimed"
+    },
+    "portfolio": [
+      "Implemented a domain project",
+      "Maintained tests and documentation"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P03-lead",
+    "title": "Full-Stack Engineer / lead",
+    "domain": "fullstack",
+    "level": "senior",
+    "target_level": "senior",
+    "years": 7,
+    "skills": {
+      "JavaScript": "supported",
+      "React": "supported",
+      "REST APIs": "supported",
+      "Node.js": "supported",
+      "SQL": "supported",
+      "Testing": "supported"
+    },
+    "portfolio": [
+      "Delivered a domain system",
+      "Led design review and mentoring"
+    ],
+    "leadership": true
+  },
+  {
+    "id": "P03-keyword-heavy",
+    "title": "Full-Stack Engineer / keyword-heavy",
+    "domain": "fullstack",
+    "level": "mid",
+    "target_level": "mid",
+    "years": null,
+    "skills": {
+      "JavaScript": "claimed",
+      "React": "claimed",
+      "REST APIs": "claimed",
+      "Node.js": "claimed",
+      "SQL": "claimed",
+      "Testing": "claimed"
+    },
+    "portfolio": [],
+    "leadership": false
+  },
+  {
+    "id": "P03-partial",
+    "title": "Full-Stack Engineer / partial",
+    "domain": "fullstack",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "JavaScript": "supported",
+      "Node.js": "supported"
+    },
+    "portfolio": [
+      "Partial domain prototype"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P04-starter",
+    "title": "DevOps Engineer / starter",
+    "domain": "devops",
+    "level": "junior",
+    "target_level": "junior",
+    "years": 0.5,
+    "skills": {
+      "Linux": "supported",
+      "Docker": "claimed"
+    },
+    "portfolio": [
+      "Introductory project"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P04-practitioner",
+    "title": "DevOps Engineer / practitioner",
+    "domain": "devops",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Linux": "supported",
+      "Docker": "supported",
+      "CI/CD": "supported",
+      "Kubernetes": "supported",
+      "Terraform": "claimed"
+    },
+    "portfolio": [
+      "Implemented a domain project",
+      "Maintained tests and documentation"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P04-lead",
+    "title": "DevOps Engineer / lead",
+    "domain": "devops",
+    "level": "senior",
+    "target_level": "senior",
+    "years": 7,
+    "skills": {
+      "Linux": "supported",
+      "Docker": "supported",
+      "CI/CD": "supported",
+      "Kubernetes": "supported",
+      "Terraform": "supported",
+      "AWS": "supported"
+    },
+    "portfolio": [
+      "Delivered a domain system",
+      "Led design review and mentoring"
+    ],
+    "leadership": true
+  },
+  {
+    "id": "P04-keyword-heavy",
+    "title": "DevOps Engineer / keyword-heavy",
+    "domain": "devops",
+    "level": "mid",
+    "target_level": "mid",
+    "years": null,
+    "skills": {
+      "Linux": "claimed",
+      "Docker": "claimed",
+      "CI/CD": "claimed",
+      "Kubernetes": "claimed",
+      "Terraform": "claimed",
+      "AWS": "claimed"
+    },
+    "portfolio": [],
+    "leadership": false
+  },
+  {
+    "id": "P04-partial",
+    "title": "DevOps Engineer / partial",
+    "domain": "devops",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Linux": "supported",
+      "Kubernetes": "supported"
+    },
+    "portfolio": [
+      "Partial domain prototype"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P05-starter",
+    "title": "Data Engineer / starter",
+    "domain": "data",
+    "level": "junior",
+    "target_level": "junior",
+    "years": 0.5,
+    "skills": {
+      "Python": "supported",
+      "SQL": "claimed"
+    },
+    "portfolio": [
+      "Introductory project"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P05-practitioner",
+    "title": "Data Engineer / practitioner",
+    "domain": "data",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Python": "supported",
+      "SQL": "supported",
+      "ETL": "supported",
+      "Spark": "supported",
+      "Airflow": "claimed"
+    },
+    "portfolio": [
+      "Implemented a domain project",
+      "Maintained tests and documentation"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P05-lead",
+    "title": "Data Engineer / lead",
+    "domain": "data",
+    "level": "senior",
+    "target_level": "senior",
+    "years": 7,
+    "skills": {
+      "Python": "supported",
+      "SQL": "supported",
+      "ETL": "supported",
+      "Spark": "supported",
+      "Airflow": "supported",
+      "Cloud Storage": "supported"
+    },
+    "portfolio": [
+      "Delivered a domain system",
+      "Led design review and mentoring"
+    ],
+    "leadership": true
+  },
+  {
+    "id": "P05-keyword-heavy",
+    "title": "Data Engineer / keyword-heavy",
+    "domain": "data",
+    "level": "mid",
+    "target_level": "mid",
+    "years": null,
+    "skills": {
+      "Python": "claimed",
+      "SQL": "claimed",
+      "ETL": "claimed",
+      "Spark": "claimed",
+      "Airflow": "claimed",
+      "Cloud Storage": "claimed"
+    },
+    "portfolio": [],
+    "leadership": false
+  },
+  {
+    "id": "P05-partial",
+    "title": "Data Engineer / partial",
+    "domain": "data",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Python": "supported",
+      "Spark": "supported"
+    },
+    "portfolio": [
+      "Partial domain prototype"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P06-starter",
+    "title": "ML Engineer / starter",
+    "domain": "ml",
+    "level": "junior",
+    "target_level": "junior",
+    "years": 0.5,
+    "skills": {
+      "Python": "supported",
+      "Machine Learning": "claimed"
+    },
+    "portfolio": [
+      "Introductory project"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P06-practitioner",
+    "title": "ML Engineer / practitioner",
+    "domain": "ml",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Python": "supported",
+      "Machine Learning": "supported",
+      "Model Evaluation": "supported",
+      "PyTorch": "supported",
+      "MLflow": "claimed"
+    },
+    "portfolio": [
+      "Implemented a domain project",
+      "Maintained tests and documentation"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P06-lead",
+    "title": "ML Engineer / lead",
+    "domain": "ml",
+    "level": "senior",
+    "target_level": "senior",
+    "years": 7,
+    "skills": {
+      "Python": "supported",
+      "Machine Learning": "supported",
+      "Model Evaluation": "supported",
+      "PyTorch": "supported",
+      "MLflow": "supported",
+      "Docker": "supported"
+    },
+    "portfolio": [
+      "Delivered a domain system",
+      "Led design review and mentoring"
+    ],
+    "leadership": true
+  },
+  {
+    "id": "P06-keyword-heavy",
+    "title": "ML Engineer / keyword-heavy",
+    "domain": "ml",
+    "level": "mid",
+    "target_level": "mid",
+    "years": null,
+    "skills": {
+      "Python": "claimed",
+      "Machine Learning": "claimed",
+      "Model Evaluation": "claimed",
+      "PyTorch": "claimed",
+      "MLflow": "claimed",
+      "Docker": "claimed"
+    },
+    "portfolio": [],
+    "leadership": false
+  },
+  {
+    "id": "P06-partial",
+    "title": "ML Engineer / partial",
+    "domain": "ml",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Python": "supported",
+      "PyTorch": "supported"
+    },
+    "portfolio": [
+      "Partial domain prototype"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P07-starter",
+    "title": "Mobile Engineer / starter",
+    "domain": "mobile",
+    "level": "junior",
+    "target_level": "junior",
+    "years": 0.5,
+    "skills": {
+      "Kotlin": "supported",
+      "Android": "claimed"
+    },
+    "portfolio": [
+      "Introductory project"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P07-practitioner",
+    "title": "Mobile Engineer / practitioner",
+    "domain": "mobile",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Kotlin": "supported",
+      "Android": "supported",
+      "REST APIs": "supported",
+      "Jetpack Compose": "supported",
+      "Testing": "claimed"
+    },
+    "portfolio": [
+      "Implemented a domain project",
+      "Maintained tests and documentation"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P07-lead",
+    "title": "Mobile Engineer / lead",
+    "domain": "mobile",
+    "level": "senior",
+    "target_level": "senior",
+    "years": 7,
+    "skills": {
+      "Kotlin": "supported",
+      "Android": "supported",
+      "REST APIs": "supported",
+      "Jetpack Compose": "supported",
+      "Testing": "supported",
+      "CI/CD": "supported"
+    },
+    "portfolio": [
+      "Delivered a domain system",
+      "Led design review and mentoring"
+    ],
+    "leadership": true
+  },
+  {
+    "id": "P07-keyword-heavy",
+    "title": "Mobile Engineer / keyword-heavy",
+    "domain": "mobile",
+    "level": "mid",
+    "target_level": "mid",
+    "years": null,
+    "skills": {
+      "Kotlin": "claimed",
+      "Android": "claimed",
+      "REST APIs": "claimed",
+      "Jetpack Compose": "claimed",
+      "Testing": "claimed",
+      "CI/CD": "claimed"
+    },
+    "portfolio": [],
+    "leadership": false
+  },
+  {
+    "id": "P07-partial",
+    "title": "Mobile Engineer / partial",
+    "domain": "mobile",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Kotlin": "supported",
+      "Jetpack Compose": "supported"
+    },
+    "portfolio": [
+      "Partial domain prototype"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P08-starter",
+    "title": "Cloud Engineer / starter",
+    "domain": "cloud",
+    "level": "junior",
+    "target_level": "junior",
+    "years": 0.5,
+    "skills": {
+      "AWS": "supported",
+      "Linux": "claimed"
+    },
+    "portfolio": [
+      "Introductory project"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P08-practitioner",
+    "title": "Cloud Engineer / practitioner",
+    "domain": "cloud",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "AWS": "supported",
+      "Linux": "supported",
+      "Networking": "supported",
+      "Terraform": "supported",
+      "IAM": "claimed"
+    },
+    "portfolio": [
+      "Implemented a domain project",
+      "Maintained tests and documentation"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P08-lead",
+    "title": "Cloud Engineer / lead",
+    "domain": "cloud",
+    "level": "senior",
+    "target_level": "senior",
+    "years": 7,
+    "skills": {
+      "AWS": "supported",
+      "Linux": "supported",
+      "Networking": "supported",
+      "Terraform": "supported",
+      "IAM": "supported",
+      "Monitoring": "supported"
+    },
+    "portfolio": [
+      "Delivered a domain system",
+      "Led design review and mentoring"
+    ],
+    "leadership": true
+  },
+  {
+    "id": "P08-keyword-heavy",
+    "title": "Cloud Engineer / keyword-heavy",
+    "domain": "cloud",
+    "level": "mid",
+    "target_level": "mid",
+    "years": null,
+    "skills": {
+      "AWS": "claimed",
+      "Linux": "claimed",
+      "Networking": "claimed",
+      "Terraform": "claimed",
+      "IAM": "claimed",
+      "Monitoring": "claimed"
+    },
+    "portfolio": [],
+    "leadership": false
+  },
+  {
+    "id": "P08-partial",
+    "title": "Cloud Engineer / partial",
+    "domain": "cloud",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "AWS": "supported",
+      "Terraform": "supported"
+    },
+    "portfolio": [
+      "Partial domain prototype"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P09-starter",
+    "title": "Security Engineer / starter",
+    "domain": "security",
+    "level": "junior",
+    "target_level": "junior",
+    "years": 0.5,
+    "skills": {
+      "Networking": "supported",
+      "Linux": "claimed"
+    },
+    "portfolio": [
+      "Introductory project"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P09-practitioner",
+    "title": "Security Engineer / practitioner",
+    "domain": "security",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Networking": "supported",
+      "Linux": "supported",
+      "Threat Modeling": "supported",
+      "SIEM": "supported",
+      "Python": "claimed"
+    },
+    "portfolio": [
+      "Implemented a domain project",
+      "Maintained tests and documentation"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P09-lead",
+    "title": "Security Engineer / lead",
+    "domain": "security",
+    "level": "senior",
+    "target_level": "senior",
+    "years": 7,
+    "skills": {
+      "Networking": "supported",
+      "Linux": "supported",
+      "Threat Modeling": "supported",
+      "SIEM": "supported",
+      "Python": "supported",
+      "IAM": "supported"
+    },
+    "portfolio": [
+      "Delivered a domain system",
+      "Led design review and mentoring"
+    ],
+    "leadership": true
+  },
+  {
+    "id": "P09-keyword-heavy",
+    "title": "Security Engineer / keyword-heavy",
+    "domain": "security",
+    "level": "mid",
+    "target_level": "mid",
+    "years": null,
+    "skills": {
+      "Networking": "claimed",
+      "Linux": "claimed",
+      "Threat Modeling": "claimed",
+      "SIEM": "claimed",
+      "Python": "claimed",
+      "IAM": "claimed"
+    },
+    "portfolio": [],
+    "leadership": false
+  },
+  {
+    "id": "P09-partial",
+    "title": "Security Engineer / partial",
+    "domain": "security",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Networking": "supported",
+      "SIEM": "supported"
+    },
+    "portfolio": [
+      "Partial domain prototype"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P10-starter",
+    "title": "QA Automation Engineer / starter",
+    "domain": "qa",
+    "level": "junior",
+    "target_level": "junior",
+    "years": 0.5,
+    "skills": {
+      "Testing": "supported",
+      "Python": "claimed"
+    },
+    "portfolio": [
+      "Introductory project"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P10-practitioner",
+    "title": "QA Automation Engineer / practitioner",
+    "domain": "qa",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Testing": "supported",
+      "Python": "supported",
+      "CI/CD": "supported",
+      "Selenium": "supported",
+      "REST APIs": "claimed"
+    },
+    "portfolio": [
+      "Implemented a domain project",
+      "Maintained tests and documentation"
+    ],
+    "leadership": false
+  },
+  {
+    "id": "P10-lead",
+    "title": "QA Automation Engineer / lead",
+    "domain": "qa",
+    "level": "senior",
+    "target_level": "senior",
+    "years": 7,
+    "skills": {
+      "Testing": "supported",
+      "Python": "supported",
+      "CI/CD": "supported",
+      "Selenium": "supported",
+      "REST APIs": "supported",
+      "SQL": "supported"
+    },
+    "portfolio": [
+      "Delivered a domain system",
+      "Led design review and mentoring"
+    ],
+    "leadership": true
+  },
+  {
+    "id": "P10-keyword-heavy",
+    "title": "QA Automation Engineer / keyword-heavy",
+    "domain": "qa",
+    "level": "mid",
+    "target_level": "mid",
+    "years": null,
+    "skills": {
+      "Testing": "claimed",
+      "Python": "claimed",
+      "CI/CD": "claimed",
+      "Selenium": "claimed",
+      "REST APIs": "claimed",
+      "SQL": "claimed"
+    },
+    "portfolio": [],
+    "leadership": false
+  },
+  {
+    "id": "P10-partial",
+    "title": "QA Automation Engineer / partial",
+    "domain": "qa",
+    "level": "mid",
+    "target_level": "mid",
+    "years": 3,
+    "skills": {
+      "Testing": "supported",
+      "Selenium": "supported"
+    },
+    "portfolio": [
+      "Partial domain prototype"
+    ],
+    "leadership": false
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "J01-junior",
+    "title": "Junior Frontend Engineer",
+    "domain": "frontend",
+    "level": "junior",
+    "min_years": 0,
+    "required": [
+      "JavaScript",
+      "React",
+      "HTML/CSS"
+    ],
+    "preferred": [
+      "TypeScript",
+      "Accessibility",
+      "Testing"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J01-mid",
+    "title": "Mid Frontend Engineer",
+    "domain": "frontend",
+    "level": "mid",
+    "min_years": 2,
+    "required": [
+      "JavaScript",
+      "React",
+      "HTML/CSS"
+    ],
+    "preferred": [
+      "TypeScript",
+      "Accessibility",
+      "Testing"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J01-senior",
+    "title": "Senior Frontend Engineer",
+    "domain": "frontend",
+    "level": "senior",
+    "min_years": 5,
+    "required": [
+      "JavaScript",
+      "React",
+      "HTML/CSS",
+      "TypeScript"
+    ],
+    "preferred": [
+      "Accessibility",
+      "Testing"
+    ],
+    "requires_leadership": true
+  },
+  {
+    "id": "J02-junior",
+    "title": "Junior Backend Engineer",
+    "domain": "backend",
+    "level": "junior",
+    "min_years": 0,
+    "required": [
+      "Python",
+      "REST APIs",
+      "SQL"
+    ],
+    "preferred": [
+      "Django",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J02-mid",
+    "title": "Mid Backend Engineer",
+    "domain": "backend",
+    "level": "mid",
+    "min_years": 2,
+    "required": [
+      "Python",
+      "REST APIs",
+      "SQL"
+    ],
+    "preferred": [
+      "Django",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J02-senior",
+    "title": "Senior Backend Engineer",
+    "domain": "backend",
+    "level": "senior",
+    "min_years": 5,
+    "required": [
+      "Python",
+      "REST APIs",
+      "SQL",
+      "Django"
+    ],
+    "preferred": [
+      "PostgreSQL",
+      "Docker"
+    ],
+    "requires_leadership": true
+  },
+  {
+    "id": "J03-junior",
+    "title": "Junior Full-Stack Engineer",
+    "domain": "fullstack",
+    "level": "junior",
+    "min_years": 0,
+    "required": [
+      "JavaScript",
+      "React",
+      "REST APIs"
+    ],
+    "preferred": [
+      "Node.js",
+      "SQL",
+      "Testing"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J03-mid",
+    "title": "Mid Full-Stack Engineer",
+    "domain": "fullstack",
+    "level": "mid",
+    "min_years": 2,
+    "required": [
+      "JavaScript",
+      "React",
+      "REST APIs"
+    ],
+    "preferred": [
+      "Node.js",
+      "SQL",
+      "Testing"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J03-senior",
+    "title": "Senior Full-Stack Engineer",
+    "domain": "fullstack",
+    "level": "senior",
+    "min_years": 5,
+    "required": [
+      "JavaScript",
+      "React",
+      "REST APIs",
+      "Node.js"
+    ],
+    "preferred": [
+      "SQL",
+      "Testing"
+    ],
+    "requires_leadership": true
+  },
+  {
+    "id": "J04-junior",
+    "title": "Junior DevOps Engineer",
+    "domain": "devops",
+    "level": "junior",
+    "min_years": 0,
+    "required": [
+      "Linux",
+      "Docker",
+      "CI/CD"
+    ],
+    "preferred": [
+      "Kubernetes",
+      "Terraform",
+      "AWS"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J04-mid",
+    "title": "Mid DevOps Engineer",
+    "domain": "devops",
+    "level": "mid",
+    "min_years": 2,
+    "required": [
+      "Linux",
+      "Docker",
+      "CI/CD"
+    ],
+    "preferred": [
+      "Kubernetes",
+      "Terraform",
+      "AWS"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J04-senior",
+    "title": "Senior DevOps Engineer",
+    "domain": "devops",
+    "level": "senior",
+    "min_years": 5,
+    "required": [
+      "Linux",
+      "Docker",
+      "CI/CD",
+      "Kubernetes"
+    ],
+    "preferred": [
+      "Terraform",
+      "AWS"
+    ],
+    "requires_leadership": true
+  },
+  {
+    "id": "J05-junior",
+    "title": "Junior Data Engineer",
+    "domain": "data",
+    "level": "junior",
+    "min_years": 0,
+    "required": [
+      "Python",
+      "SQL",
+      "ETL"
+    ],
+    "preferred": [
+      "Spark",
+      "Airflow",
+      "Cloud Storage"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J05-mid",
+    "title": "Mid Data Engineer",
+    "domain": "data",
+    "level": "mid",
+    "min_years": 2,
+    "required": [
+      "Python",
+      "SQL",
+      "ETL"
+    ],
+    "preferred": [
+      "Spark",
+      "Airflow",
+      "Cloud Storage"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J05-senior",
+    "title": "Senior Data Engineer",
+    "domain": "data",
+    "level": "senior",
+    "min_years": 5,
+    "required": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Spark"
+    ],
+    "preferred": [
+      "Airflow",
+      "Cloud Storage"
+    ],
+    "requires_leadership": true
+  },
+  {
+    "id": "J06-junior",
+    "title": "Junior ML Engineer",
+    "domain": "ml",
+    "level": "junior",
+    "min_years": 0,
+    "required": [
+      "Python",
+      "Machine Learning",
+      "Model Evaluation"
+    ],
+    "preferred": [
+      "PyTorch",
+      "MLflow",
+      "Docker"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J06-mid",
+    "title": "Mid ML Engineer",
+    "domain": "ml",
+    "level": "mid",
+    "min_years": 2,
+    "required": [
+      "Python",
+      "Machine Learning",
+      "Model Evaluation"
+    ],
+    "preferred": [
+      "PyTorch",
+      "MLflow",
+      "Docker"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J06-senior",
+    "title": "Senior ML Engineer",
+    "domain": "ml",
+    "level": "senior",
+    "min_years": 5,
+    "required": [
+      "Python",
+      "Machine Learning",
+      "Model Evaluation",
+      "PyTorch"
+    ],
+    "preferred": [
+      "MLflow",
+      "Docker"
+    ],
+    "requires_leadership": true
+  },
+  {
+    "id": "J07-junior",
+    "title": "Junior Mobile Engineer",
+    "domain": "mobile",
+    "level": "junior",
+    "min_years": 0,
+    "required": [
+      "Kotlin",
+      "Android",
+      "REST APIs"
+    ],
+    "preferred": [
+      "Jetpack Compose",
+      "Testing",
+      "CI/CD"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J07-mid",
+    "title": "Mid Mobile Engineer",
+    "domain": "mobile",
+    "level": "mid",
+    "min_years": 2,
+    "required": [
+      "Kotlin",
+      "Android",
+      "REST APIs"
+    ],
+    "preferred": [
+      "Jetpack Compose",
+      "Testing",
+      "CI/CD"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J07-senior",
+    "title": "Senior Mobile Engineer",
+    "domain": "mobile",
+    "level": "senior",
+    "min_years": 5,
+    "required": [
+      "Kotlin",
+      "Android",
+      "REST APIs",
+      "Jetpack Compose"
+    ],
+    "preferred": [
+      "Testing",
+      "CI/CD"
+    ],
+    "requires_leadership": true
+  },
+  {
+    "id": "J08-junior",
+    "title": "Junior Cloud Engineer",
+    "domain": "cloud",
+    "level": "junior",
+    "min_years": 0,
+    "required": [
+      "AWS",
+      "Linux",
+      "Networking"
+    ],
+    "preferred": [
+      "Terraform",
+      "IAM",
+      "Monitoring"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J08-mid",
+    "title": "Mid Cloud Engineer",
+    "domain": "cloud",
+    "level": "mid",
+    "min_years": 2,
+    "required": [
+      "AWS",
+      "Linux",
+      "Networking"
+    ],
+    "preferred": [
+      "Terraform",
+      "IAM",
+      "Monitoring"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J08-senior",
+    "title": "Senior Cloud Engineer",
+    "domain": "cloud",
+    "level": "senior",
+    "min_years": 5,
+    "required": [
+      "AWS",
+      "Linux",
+      "Networking",
+      "Terraform"
+    ],
+    "preferred": [
+      "IAM",
+      "Monitoring"
+    ],
+    "requires_leadership": true
+  },
+  {
+    "id": "J09-junior",
+    "title": "Junior Security Engineer",
+    "domain": "security",
+    "level": "junior",
+    "min_years": 0,
+    "required": [
+      "Networking",
+      "Linux",
+      "Threat Modeling"
+    ],
+    "preferred": [
+      "SIEM",
+      "Python",
+      "IAM"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J09-mid",
+    "title": "Mid Security Engineer",
+    "domain": "security",
+    "level": "mid",
+    "min_years": 2,
+    "required": [
+      "Networking",
+      "Linux",
+      "Threat Modeling"
+    ],
+    "preferred": [
+      "SIEM",
+      "Python",
+      "IAM"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J09-senior",
+    "title": "Senior Security Engineer",
+    "domain": "security",
+    "level": "senior",
+    "min_years": 5,
+    "required": [
+      "Networking",
+      "Linux",
+      "Threat Modeling",
+      "SIEM"
+    ],
+    "preferred": [
+      "Python",
+      "IAM"
+    ],
+    "requires_leadership": true
+  },
+  {
+    "id": "J10-junior",
+    "title": "Junior QA Automation Engineer",
+    "domain": "qa",
+    "level": "junior",
+    "min_years": 0,
+    "required": [
+      "Testing",
+      "Python",
+      "CI/CD"
+    ],
+    "preferred": [
+      "Selenium",
+      "REST APIs",
+      "SQL"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J10-mid",
+    "title": "Mid QA Automation Engineer",
+    "domain": "qa",
+    "level": "mid",
+    "min_years": 2,
+    "required": [
+      "Testing",
+      "Python",
+      "CI/CD"
+    ],
+    "preferred": [
+      "Selenium",
+      "REST APIs",
+      "SQL"
+    ],
+    "requires_leadership": false
+  },
+  {
+    "id": "J10-senior",
+    "title": "Senior QA Automation Engineer",
+    "domain": "qa",
+    "level": "senior",
+    "min_years": 5,
+    "required": [
+      "Testing",
+      "Python",
+      "CI/CD",
+      "Selenium"
+    ],
+    "preferred": [
+      "REST APIs",
+      "SQL"
+    ],
+    "requires_leadership": true
+  }
+]

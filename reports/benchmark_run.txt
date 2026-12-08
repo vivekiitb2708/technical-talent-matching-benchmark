@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "profiles": 50,
+    "jobs": 30,
+    "pairs": 1500,
+    "judged_queries": 20,
+    "judged_pairs": 100,
+    "edge_cases": 50,
+    "edge_passed": 50
+  },
+  "summary": {
+    "keyword": {
+      "judged_queries": 20,
+      "full_catalog_profiles": 50,
+      "ranking_at_3": {
+        "precision": 0.833333,
+        "recall": 1.0,
+        "ndcg": 0.839575,
+        "mrr": 1.0
+      },
+      "catalog_at_5": {
+        "required_evidence_gap_rate": 0.752,
+        "experience_below_minimum_rate": 0.204,
+        "seniority_gap_rate": 0.248,
+        "review_or_gap_rate": 0.792
+      }
+    },
+    "rubric": {
+      "judged_queries": 20,
+      "full_catalog_profiles": 50,
+      "ranking_at_3": {
+        "precision": 0.833333,
+        "recall": 1.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      "catalog_at_5": {
+        "required_evidence_gap_rate": 0.792,
+        "experience_below_minimum_rate": 0.0,
+        "seniority_gap_rate": 0.04,
+        "review_or_gap_rate": 0.792
+      }
+    }
+  }
+}

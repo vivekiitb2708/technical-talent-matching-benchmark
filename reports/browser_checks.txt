@@ -1,0 +1,2 @@
+Local Chromium browser smoke test: passed
+Generated standalone HTML loaded via set_content (file:// navigation blocked by environment policy), profile selection, exact score, tab navigation, top-K selection, JSON/CSV downloads, 50 edge case rows, mobile viewport, and no JS runtime errors.

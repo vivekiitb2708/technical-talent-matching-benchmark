@@ -8,7 +8,7 @@ A reproducible, synthetic benchmark for assessing whether job recommendations al
 
 **Dashboard:** open [`docs/index.html`](docs/index.html) locally, or enable GitHub Pages as described in [DEPLOYMENT.md](DEPLOYMENT.md). No server, API key, account or runtime dependencies are necessary.
 
-![Match explorer screenshot](reports/dashboard-preview.png)
+**Website:** [GitHub Pages dashboard](https://vivekiitb2708.github.io/technical-talent-matching-benchmark/) (available after Pages is enabled).
 
 ## What the project demonstrates
 
@@ -44,7 +44,7 @@ A reproducible, synthetic benchmark for assessing whether job recommendations al
 
 All 50 seeded checks detected the expected flag. The higher evidence-gap rate is a trade-off, not hidden. Results are derived from templated fictional profiles and design-authored relevance labels, not independent human annotations, real hiring outcomes or an external LLM. The rubric was refined on this same designed benchmark; perfect NDCG is not held-out validation. Gap diagnostics are computed by the same rubric used for ranking. The keyword baseline is intentionally simple and ignores evidence levels and seniority. See [METHODOLOGY.md](METHODOLOGY.md) for formulas and limitations.
 
-![Benchmark results screenshot](reports/results-preview.png)
+Run the optional browser smoke test below to generate dashboard and results screenshots.
 
 ## Run locally
 
@@ -111,7 +111,7 @@ technical-talent-matching-benchmark/
 ├── examples/                 # sample external ranking format
 ├── website/template.html     # editable HTML, CSS and JavaScript
 ├── docs/index.html           # generated standalone GitHub Pages website
-├── reports/                  # actual run results, CSV, logs and screenshots
+├── reports/                  # actual run results, CSV and logs
 ├── scripts/browser_smoke.py  # optional browser checks
 ├── .github/workflows/ci.yml  # Linux/Windows Python test matrix
 ├── build_site.py             # embed reproducible benchmark data into website

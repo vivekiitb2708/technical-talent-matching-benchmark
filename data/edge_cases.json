@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "E01-claimed_core",
+    "profile": {
+      "id": "E01-claimed_core",
+      "title": "Frontend Engineer / lead",
+      "domain": "frontend",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "JavaScript": "claimed",
+        "React": "supported",
+        "HTML/CSS": "supported",
+        "TypeScript": "supported",
+        "Accessibility": "supported",
+        "Testing": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J01-senior",
+    "expected_flag": "required_skill_unverified"
+  },
+  {
+    "id": "E01-undocumented_core",
+    "profile": {
+      "id": "E01-undocumented_core",
+      "title": "Frontend Engineer / lead",
+      "domain": "frontend",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "React": "supported",
+        "HTML/CSS": "supported",
+        "TypeScript": "supported",
+        "Accessibility": "supported",
+        "Testing": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J01-senior",
+    "expected_flag": "required_skill_not_documented"
+  },
+  {
+    "id": "E01-unknown_years",
+    "profile": {
+      "id": "E01-unknown_years",
+      "title": "Frontend Engineer / lead",
+      "domain": "frontend",
+      "level": "senior",
+      "target_level": "senior",
+      "years": null,
+      "skills": {
+        "JavaScript": "supported",
+        "React": "supported",
+        "HTML/CSS": "supported",
+        "TypeScript": "supported",
+        "Accessibility": "supported",
+        "Testing": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J01-senior",
+    "expected_flag": "experience_unknown"
+  },
+  {
+    "id": "E01-below_minimum",
+    "profile": {
+      "id": "E01-below_minimum",
+      "title": "Frontend Engineer / lead",
+      "domain": "frontend",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 4,
+      "skills": {
+        "JavaScript": "supported",
+        "React": "supported",
+        "HTML/CSS": "supported",
+        "TypeScript": "supported",
+        "Accessibility": "supported",
+        "Testing": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J01-senior",
+    "expected_flag": "experience_below_minimum"
+  },
+  {
+    "id": "E01-no_leadership",
+    "profile": {
+      "id": "E01-no_leadership",
+      "title": "Frontend Engineer / lead",
+      "domain": "frontend",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "JavaScript": "supported",
+        "React": "supported",
+        "HTML/CSS": "supported",
+        "TypeScript": "supported",
+        "Accessibility": "supported",
+        "Testing": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": false
+    },
+    "job_id": "J01-senior",
+    "expected_flag": "leadership_not_documented"
+  },
+  {
+    "id": "E02-claimed_core",
+    "profile": {
+      "id": "E02-claimed_core",
+      "title": "Backend Engineer / lead",
+      "domain": "backend",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Python": "claimed",
+        "REST APIs": "supported",
+        "SQL": "supported",
+        "Django": "supported",
+        "PostgreSQL": "supported",
+        "Docker": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J02-senior",
+    "expected_flag": "required_skill_unverified"
+  },
+  {
+    "id": "E02-undocumented_core",
+    "profile": {
+      "id": "E02-undocumented_core",
+      "title": "Backend Engineer / lead",
+      "domain": "backend",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "REST APIs": "supported",
+        "SQL": "supported",
+        "Django": "supported",
+        "PostgreSQL": "supported",
+        "Docker": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J02-senior",
+    "expected_flag": "required_skill_not_documented"
+  },
+  {
+    "id": "E02-unknown_years",
+    "profile": {
+      "id": "E02-unknown_years",
+      "title": "Backend Engineer / lead",
+      "domain": "backend",
+      "level": "senior",
+      "target_level": "senior",
+      "years": null,
+      "skills": {
+        "Python": "supported",
+        "REST APIs": "supported",
+        "SQL": "supported",
+        "Django": "supported",
+        "PostgreSQL": "supported",
+        "Docker": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J02-senior",
+    "expected_flag": "experience_unknown"
+  },
+  {
+    "id": "E02-below_minimum",
+    "profile": {
+      "id": "E02-below_minimum",
+      "title": "Backend Engineer / lead",
+      "domain": "backend",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 4,
+      "skills": {
+        "Python": "supported",
+        "REST APIs": "supported",
+        "SQL": "supported",
+        "Django": "supported",
+        "PostgreSQL": "supported",
+        "Docker": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J02-senior",
+    "expected_flag": "experience_below_minimum"
+  },
+  {
+    "id": "E02-no_leadership",
+    "profile": {
+      "id": "E02-no_leadership",
+      "title": "Backend Engineer / lead",
+      "domain": "backend",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Python": "supported",
+        "REST APIs": "supported",
+        "SQL": "supported",
+        "Django": "supported",
+        "PostgreSQL": "supported",
+        "Docker": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": false
+    },
+    "job_id": "J02-senior",
+    "expected_flag": "leadership_not_documented"
+  },
+  {
+    "id": "E03-claimed_core",
+    "profile": {
+      "id": "E03-claimed_core",
+      "title": "Full-Stack Engineer / lead",
+      "domain": "fullstack",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "JavaScript": "claimed",
+        "React": "supported",
+        "REST APIs": "supported",
+        "Node.js": "supported",
+        "SQL": "supported",
+        "Testing": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J03-senior",
+    "expected_flag": "required_skill_unverified"
+  },
+  {
+    "id": "E03-undocumented_core",
+    "profile": {
+      "id": "E03-undocumented_core",
+      "title": "Full-Stack Engineer / lead",
+      "domain": "fullstack",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "React": "supported",
+        "REST APIs": "supported",
+        "Node.js": "supported",
+        "SQL": "supported",
+        "Testing": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J03-senior",
+    "expected_flag": "required_skill_not_documented"
+  },
+  {
+    "id": "E03-unknown_years",
+    "profile": {
+      "id": "E03-unknown_years",
+      "title": "Full-Stack Engineer / lead",
+      "domain": "fullstack",
+      "level": "senior",
+      "target_level": "senior",
+      "years": null,
+      "skills": {
+        "JavaScript": "supported",
+        "React": "supported",
+        "REST APIs": "supported",
+        "Node.js": "supported",
+        "SQL": "supported",
+        "Testing": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J03-senior",
+    "expected_flag": "experience_unknown"
+  },
+  {
+    "id": "E03-below_minimum",
+    "profile": {
+      "id": "E03-below_minimum",
+      "title": "Full-Stack Engineer / lead",
+      "domain": "fullstack",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 4,
+      "skills": {
+        "JavaScript": "supported",
+        "React": "supported",
+        "REST APIs": "supported",
+        "Node.js": "supported",
+        "SQL": "supported",
+        "Testing": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J03-senior",
+    "expected_flag": "experience_below_minimum"
+  },
+  {
+    "id": "E03-no_leadership",
+    "profile": {
+      "id": "E03-no_leadership",
+      "title": "Full-Stack Engineer / lead",
+      "domain": "fullstack",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "JavaScript": "supported",
+        "React": "supported",
+        "REST APIs": "supported",
+        "Node.js": "supported",
+        "SQL": "supported",
+        "Testing": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": false
+    },
+    "job_id": "J03-senior",
+    "expected_flag": "leadership_not_documented"
+  },
+  {
+    "id": "E04-claimed_core",
+    "profile": {
+      "id": "E04-claimed_core",
+      "title": "DevOps Engineer / lead",
+      "domain": "devops",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Linux": "claimed",
+        "Docker": "supported",
+        "CI/CD": "supported",
+        "Kubernetes": "supported",
+        "Terraform": "supported",
+        "AWS": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J04-senior",
+    "expected_flag": "required_skill_unverified"
+  },
+  {
+    "id": "E04-undocumented_core",
+    "profile": {
+      "id": "E04-undocumented_core",
+      "title": "DevOps Engineer / lead",
+      "domain": "devops",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Docker": "supported",
+        "CI/CD": "supported",
+        "Kubernetes": "supported",
+        "Terraform": "supported",
+        "AWS": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J04-senior",
+    "expected_flag": "required_skill_not_documented"
+  },
+  {
+    "id": "E04-unknown_years",
+    "profile": {
+      "id": "E04-unknown_years",
+      "title": "DevOps Engineer / lead",
+      "domain": "devops",
+      "level": "senior",
+      "target_level": "senior",
+      "years": null,
+      "skills": {
+        "Linux": "supported",
+        "Docker": "supported",
+        "CI/CD": "supported",
+        "Kubernetes": "supported",
+        "Terraform": "supported",
+        "AWS": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J04-senior",
+    "expected_flag": "experience_unknown"
+  },
+  {
+    "id": "E04-below_minimum",
+    "profile": {
+      "id": "E04-below_minimum",
+      "title": "DevOps Engineer / lead",
+      "domain": "devops",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 4,
+      "skills": {
+        "Linux": "supported",
+        "Docker": "supported",
+        "CI/CD": "supported",
+        "Kubernetes": "supported",
+        "Terraform": "supported",
+        "AWS": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J04-senior",
+    "expected_flag": "experience_below_minimum"
+  },
+  {
+    "id": "E04-no_leadership",
+    "profile": {
+      "id": "E04-no_leadership",
+      "title": "DevOps Engineer / lead",
+      "domain": "devops",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Linux": "supported",
+        "Docker": "supported",
+        "CI/CD": "supported",
+        "Kubernetes": "supported",
+        "Terraform": "supported",
+        "AWS": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": false
+    },
+    "job_id": "J04-senior",
+    "expected_flag": "leadership_not_documented"
+  },
+  {
+    "id": "E05-claimed_core",
+    "profile": {
+      "id": "E05-claimed_core",
+      "title": "Data Engineer / lead",
+      "domain": "data",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Python": "claimed",
+        "SQL": "supported",
+        "ETL": "supported",
+        "Spark": "supported",
+        "Airflow": "supported",
+        "Cloud Storage": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J05-senior",
+    "expected_flag": "required_skill_unverified"
+  },
+  {
+    "id": "E05-undocumented_core",
+    "profile": {
+      "id": "E05-undocumented_core",
+      "title": "Data Engineer / lead",
+      "domain": "data",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "SQL": "supported",
+        "ETL": "supported",
+        "Spark": "supported",
+        "Airflow": "supported",
+        "Cloud Storage": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J05-senior",
+    "expected_flag": "required_skill_not_documented"
+  },
+  {
+    "id": "E05-unknown_years",
+    "profile": {
+      "id": "E05-unknown_years",
+      "title": "Data Engineer / lead",
+      "domain": "data",
+      "level": "senior",
+      "target_level": "senior",
+      "years": null,
+      "skills": {
+        "Python": "supported",
+        "SQL": "supported",
+        "ETL": "supported",
+        "Spark": "supported",
+        "Airflow": "supported",
+        "Cloud Storage": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J05-senior",
+    "expected_flag": "experience_unknown"
+  },
+  {
+    "id": "E05-below_minimum",
+    "profile": {
+      "id": "E05-below_minimum",
+      "title": "Data Engineer / lead",
+      "domain": "data",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 4,
+      "skills": {
+        "Python": "supported",
+        "SQL": "supported",
+        "ETL": "supported",
+        "Spark": "supported",
+        "Airflow": "supported",
+        "Cloud Storage": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J05-senior",
+    "expected_flag": "experience_below_minimum"
+  },
+  {
+    "id": "E05-no_leadership",
+    "profile": {
+      "id": "E05-no_leadership",
+      "title": "Data Engineer / lead",
+      "domain": "data",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Python": "supported",
+        "SQL": "supported",
+        "ETL": "supported",
+        "Spark": "supported",
+        "Airflow": "supported",
+        "Cloud Storage": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": false
+    },
+    "job_id": "J05-senior",
+    "expected_flag": "leadership_not_documented"
+  },
+  {
+    "id": "E06-claimed_core",
+    "profile": {
+      "id": "E06-claimed_core",
+      "title": "ML Engineer / lead",
+      "domain": "ml",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Python": "claimed",
+        "Machine Learning": "supported",
+        "Model Evaluation": "supported",
+        "PyTorch": "supported",
+        "MLflow": "supported",
+        "Docker": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J06-senior",
+    "expected_flag": "required_skill_unverified"
+  },
+  {
+    "id": "E06-undocumented_core",
+    "profile": {
+      "id": "E06-undocumented_core",
+      "title": "ML Engineer / lead",
+      "domain": "ml",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Machine Learning": "supported",
+        "Model Evaluation": "supported",
+        "PyTorch": "supported",
+        "MLflow": "supported",
+        "Docker": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J06-senior",
+    "expected_flag": "required_skill_not_documented"
+  },
+  {
+    "id": "E06-unknown_years",
+    "profile": {
+      "id": "E06-unknown_years",
+      "title": "ML Engineer / lead",
+      "domain": "ml",
+      "level": "senior",
+      "target_level": "senior",
+      "years": null,
+      "skills": {
+        "Python": "supported",
+        "Machine Learning": "supported",
+        "Model Evaluation": "supported",
+        "PyTorch": "supported",
+        "MLflow": "supported",
+        "Docker": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J06-senior",
+    "expected_flag": "experience_unknown"
+  },
+  {
+    "id": "E06-below_minimum",
+    "profile": {
+      "id": "E06-below_minimum",
+      "title": "ML Engineer / lead",
+      "domain": "ml",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 4,
+      "skills": {
+        "Python": "supported",
+        "Machine Learning": "supported",
+        "Model Evaluation": "supported",
+        "PyTorch": "supported",
+        "MLflow": "supported",
+        "Docker": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J06-senior",
+    "expected_flag": "experience_below_minimum"
+  },
+  {
+    "id": "E06-no_leadership",
+    "profile": {
+      "id": "E06-no_leadership",
+      "title": "ML Engineer / lead",
+      "domain": "ml",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Python": "supported",
+        "Machine Learning": "supported",
+        "Model Evaluation": "supported",
+        "PyTorch": "supported",
+        "MLflow": "supported",
+        "Docker": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": false
+    },
+    "job_id": "J06-senior",
+    "expected_flag": "leadership_not_documented"
+  },
+  {
+    "id": "E07-claimed_core",
+    "profile": {
+      "id": "E07-claimed_core",
+      "title": "Mobile Engineer / lead",
+      "domain": "mobile",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Kotlin": "claimed",
+        "Android": "supported",
+        "REST APIs": "supported",
+        "Jetpack Compose": "supported",
+        "Testing": "supported",
+        "CI/CD": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J07-senior",
+    "expected_flag": "required_skill_unverified"
+  },
+  {
+    "id": "E07-undocumented_core",
+    "profile": {
+      "id": "E07-undocumented_core",
+      "title": "Mobile Engineer / lead",
+      "domain": "mobile",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Android": "supported",
+        "REST APIs": "supported",
+        "Jetpack Compose": "supported",
+        "Testing": "supported",
+        "CI/CD": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J07-senior",
+    "expected_flag": "required_skill_not_documented"
+  },
+  {
+    "id": "E07-unknown_years",
+    "profile": {
+      "id": "E07-unknown_years",
+      "title": "Mobile Engineer / lead",
+      "domain": "mobile",
+      "level": "senior",
+      "target_level": "senior",
+      "years": null,
+      "skills": {
+        "Kotlin": "supported",
+        "Android": "supported",
+        "REST APIs": "supported",
+        "Jetpack Compose": "supported",
+        "Testing": "supported",
+        "CI/CD": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J07-senior",
+    "expected_flag": "experience_unknown"
+  },
+  {
+    "id": "E07-below_minimum",
+    "profile": {
+      "id": "E07-below_minimum",
+      "title": "Mobile Engineer / lead",
+      "domain": "mobile",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 4,
+      "skills": {
+        "Kotlin": "supported",
+        "Android": "supported",
+        "REST APIs": "supported",
+        "Jetpack Compose": "supported",
+        "Testing": "supported",
+        "CI/CD": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J07-senior",
+    "expected_flag": "experience_below_minimum"
+  },
+  {
+    "id": "E07-no_leadership",
+    "profile": {
+      "id": "E07-no_leadership",
+      "title": "Mobile Engineer / lead",
+      "domain": "mobile",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Kotlin": "supported",
+        "Android": "supported",
+        "REST APIs": "supported",
+        "Jetpack Compose": "supported",
+        "Testing": "supported",
+        "CI/CD": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": false
+    },
+    "job_id": "J07-senior",
+    "expected_flag": "leadership_not_documented"
+  },
+  {
+    "id": "E08-claimed_core",
+    "profile": {
+      "id": "E08-claimed_core",
+      "title": "Cloud Engineer / lead",
+      "domain": "cloud",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "AWS": "claimed",
+        "Linux": "supported",
+        "Networking": "supported",
+        "Terraform": "supported",
+        "IAM": "supported",
+        "Monitoring": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J08-senior",
+    "expected_flag": "required_skill_unverified"
+  },
+  {
+    "id": "E08-undocumented_core",
+    "profile": {
+      "id": "E08-undocumented_core",
+      "title": "Cloud Engineer / lead",
+      "domain": "cloud",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Linux": "supported",
+        "Networking": "supported",
+        "Terraform": "supported",
+        "IAM": "supported",
+        "Monitoring": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J08-senior",
+    "expected_flag": "required_skill_not_documented"
+  },
+  {
+    "id": "E08-unknown_years",
+    "profile": {
+      "id": "E08-unknown_years",
+      "title": "Cloud Engineer / lead",
+      "domain": "cloud",
+      "level": "senior",
+      "target_level": "senior",
+      "years": null,
+      "skills": {
+        "AWS": "supported",
+        "Linux": "supported",
+        "Networking": "supported",
+        "Terraform": "supported",
+        "IAM": "supported",
+        "Monitoring": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J08-senior",
+    "expected_flag": "experience_unknown"
+  },
+  {
+    "id": "E08-below_minimum",
+    "profile": {
+      "id": "E08-below_minimum",
+      "title": "Cloud Engineer / lead",
+      "domain": "cloud",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 4,
+      "skills": {
+        "AWS": "supported",
+        "Linux": "supported",
+        "Networking": "supported",
+        "Terraform": "supported",
+        "IAM": "supported",
+        "Monitoring": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J08-senior",
+    "expected_flag": "experience_below_minimum"
+  },
+  {
+    "id": "E08-no_leadership",
+    "profile": {
+      "id": "E08-no_leadership",
+      "title": "Cloud Engineer / lead",
+      "domain": "cloud",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "AWS": "supported",
+        "Linux": "supported",
+        "Networking": "supported",
+        "Terraform": "supported",
+        "IAM": "supported",
+        "Monitoring": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": false
+    },
+    "job_id": "J08-senior",
+    "expected_flag": "leadership_not_documented"
+  },
+  {
+    "id": "E09-claimed_core",
+    "profile": {
+      "id": "E09-claimed_core",
+      "title": "Security Engineer / lead",
+      "domain": "security",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Networking": "claimed",
+        "Linux": "supported",
+        "Threat Modeling": "supported",
+        "SIEM": "supported",
+        "Python": "supported",
+        "IAM": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J09-senior",
+    "expected_flag": "required_skill_unverified"
+  },
+  {
+    "id": "E09-undocumented_core",
+    "profile": {
+      "id": "E09-undocumented_core",
+      "title": "Security Engineer / lead",
+      "domain": "security",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Linux": "supported",
+        "Threat Modeling": "supported",
+        "SIEM": "supported",
+        "Python": "supported",
+        "IAM": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J09-senior",
+    "expected_flag": "required_skill_not_documented"
+  },
+  {
+    "id": "E09-unknown_years",
+    "profile": {
+      "id": "E09-unknown_years",
+      "title": "Security Engineer / lead",
+      "domain": "security",
+      "level": "senior",
+      "target_level": "senior",
+      "years": null,
+      "skills": {
+        "Networking": "supported",
+        "Linux": "supported",
+        "Threat Modeling": "supported",
+        "SIEM": "supported",
+        "Python": "supported",
+        "IAM": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J09-senior",
+    "expected_flag": "experience_unknown"
+  },
+  {
+    "id": "E09-below_minimum",
+    "profile": {
+      "id": "E09-below_minimum",
+      "title": "Security Engineer / lead",
+      "domain": "security",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 4,
+      "skills": {
+        "Networking": "supported",
+        "Linux": "supported",
+        "Threat Modeling": "supported",
+        "SIEM": "supported",
+        "Python": "supported",
+        "IAM": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J09-senior",
+    "expected_flag": "experience_below_minimum"
+  },
+  {
+    "id": "E09-no_leadership",
+    "profile": {
+      "id": "E09-no_leadership",
+      "title": "Security Engineer / lead",
+      "domain": "security",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Networking": "supported",
+        "Linux": "supported",
+        "Threat Modeling": "supported",
+        "SIEM": "supported",
+        "Python": "supported",
+        "IAM": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": false
+    },
+    "job_id": "J09-senior",
+    "expected_flag": "leadership_not_documented"
+  },
+  {
+    "id": "E10-claimed_core",
+    "profile": {
+      "id": "E10-claimed_core",
+      "title": "QA Automation Engineer / lead",
+      "domain": "qa",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Testing": "claimed",
+        "Python": "supported",
+        "CI/CD": "supported",
+        "Selenium": "supported",
+        "REST APIs": "supported",
+        "SQL": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J10-senior",
+    "expected_flag": "required_skill_unverified"
+  },
+  {
+    "id": "E10-undocumented_core",
+    "profile": {
+      "id": "E10-undocumented_core",
+      "title": "QA Automation Engineer / lead",
+      "domain": "qa",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Python": "supported",
+        "CI/CD": "supported",
+        "Selenium": "supported",
+        "REST APIs": "supported",
+        "SQL": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J10-senior",
+    "expected_flag": "required_skill_not_documented"
+  },
+  {
+    "id": "E10-unknown_years",
+    "profile": {
+      "id": "E10-unknown_years",
+      "title": "QA Automation Engineer / lead",
+      "domain": "qa",
+      "level": "senior",
+      "target_level": "senior",
+      "years": null,
+      "skills": {
+        "Testing": "supported",
+        "Python": "supported",
+        "CI/CD": "supported",
+        "Selenium": "supported",
+        "REST APIs": "supported",
+        "SQL": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J10-senior",
+    "expected_flag": "experience_unknown"
+  },
+  {
+    "id": "E10-below_minimum",
+    "profile": {
+      "id": "E10-below_minimum",
+      "title": "QA Automation Engineer / lead",
+      "domain": "qa",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 4,
+      "skills": {
+        "Testing": "supported",
+        "Python": "supported",
+        "CI/CD": "supported",
+        "Selenium": "supported",
+        "REST APIs": "supported",
+        "SQL": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": true
+    },
+    "job_id": "J10-senior",
+    "expected_flag": "experience_below_minimum"
+  },
+  {
+    "id": "E10-no_leadership",
+    "profile": {
+      "id": "E10-no_leadership",
+      "title": "QA Automation Engineer / lead",
+      "domain": "qa",
+      "level": "senior",
+      "target_level": "senior",
+      "years": 7,
+      "skills": {
+        "Testing": "supported",
+        "Python": "supported",
+        "CI/CD": "supported",
+        "Selenium": "supported",
+        "REST APIs": "supported",
+        "SQL": "supported"
+      },
+      "portfolio": [
+        "Delivered a domain system",
+        "Led design review and mentoring"
+      ],
+      "leadership": false
+    },
+    "job_id": "J10-senior",
+    "expected_flag": "leadership_not_documented"
+  }
+]

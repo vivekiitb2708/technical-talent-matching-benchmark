@@ -1,0 +1,602 @@
+[
+  {
+    "profile_id": "P01-practitioner",
+    "labels": [
+      {
+        "job_id": "J01-junior",
+        "grade": 2,
+        "reason": "Core evidence supports junior work; stated target is mid-level."
+      },
+      {
+        "job_id": "J01-mid",
+        "grade": 3,
+        "reason": "Documented core skills and 3 years support mid-level role."
+      },
+      {
+        "job_id": "J01-senior",
+        "grade": 0,
+        "reason": "Below 5-year minimum and no leadership evidence."
+      },
+      {
+        "job_id": "J02-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J02-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P01-lead",
+    "labels": [
+      {
+        "job_id": "J01-junior",
+        "grade": 2,
+        "reason": "Core skills support junior role; stated target is senior-level work."
+      },
+      {
+        "job_id": "J01-mid",
+        "grade": 3,
+        "reason": "Core skills and experience support mid-level work."
+      },
+      {
+        "job_id": "J01-senior",
+        "grade": 3,
+        "reason": "Core, preferred skills, experience and leadership support senior role."
+      },
+      {
+        "job_id": "J02-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J02-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P02-practitioner",
+    "labels": [
+      {
+        "job_id": "J02-junior",
+        "grade": 2,
+        "reason": "Core evidence supports junior work; stated target is mid-level."
+      },
+      {
+        "job_id": "J02-mid",
+        "grade": 3,
+        "reason": "Documented core skills and 3 years support mid-level role."
+      },
+      {
+        "job_id": "J02-senior",
+        "grade": 0,
+        "reason": "Below 5-year minimum and no leadership evidence."
+      },
+      {
+        "job_id": "J03-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J03-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P02-lead",
+    "labels": [
+      {
+        "job_id": "J02-junior",
+        "grade": 2,
+        "reason": "Core skills support junior role; stated target is senior-level work."
+      },
+      {
+        "job_id": "J02-mid",
+        "grade": 3,
+        "reason": "Core skills and experience support mid-level work."
+      },
+      {
+        "job_id": "J02-senior",
+        "grade": 3,
+        "reason": "Core, preferred skills, experience and leadership support senior role."
+      },
+      {
+        "job_id": "J03-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J03-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P03-practitioner",
+    "labels": [
+      {
+        "job_id": "J03-junior",
+        "grade": 2,
+        "reason": "Core evidence supports junior work; stated target is mid-level."
+      },
+      {
+        "job_id": "J03-mid",
+        "grade": 3,
+        "reason": "Documented core skills and 3 years support mid-level role."
+      },
+      {
+        "job_id": "J03-senior",
+        "grade": 0,
+        "reason": "Below 5-year minimum and no leadership evidence."
+      },
+      {
+        "job_id": "J04-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J04-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P03-lead",
+    "labels": [
+      {
+        "job_id": "J03-junior",
+        "grade": 2,
+        "reason": "Core skills support junior role; stated target is senior-level work."
+      },
+      {
+        "job_id": "J03-mid",
+        "grade": 3,
+        "reason": "Core skills and experience support mid-level work."
+      },
+      {
+        "job_id": "J03-senior",
+        "grade": 3,
+        "reason": "Core, preferred skills, experience and leadership support senior role."
+      },
+      {
+        "job_id": "J04-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J04-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P04-practitioner",
+    "labels": [
+      {
+        "job_id": "J04-junior",
+        "grade": 2,
+        "reason": "Core evidence supports junior work; stated target is mid-level."
+      },
+      {
+        "job_id": "J04-mid",
+        "grade": 3,
+        "reason": "Documented core skills and 3 years support mid-level role."
+      },
+      {
+        "job_id": "J04-senior",
+        "grade": 0,
+        "reason": "Below 5-year minimum and no leadership evidence."
+      },
+      {
+        "job_id": "J05-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J05-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P04-lead",
+    "labels": [
+      {
+        "job_id": "J04-junior",
+        "grade": 2,
+        "reason": "Core skills support junior role; stated target is senior-level work."
+      },
+      {
+        "job_id": "J04-mid",
+        "grade": 3,
+        "reason": "Core skills and experience support mid-level work."
+      },
+      {
+        "job_id": "J04-senior",
+        "grade": 3,
+        "reason": "Core, preferred skills, experience and leadership support senior role."
+      },
+      {
+        "job_id": "J05-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J05-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P05-practitioner",
+    "labels": [
+      {
+        "job_id": "J05-junior",
+        "grade": 2,
+        "reason": "Core evidence supports junior work; stated target is mid-level."
+      },
+      {
+        "job_id": "J05-mid",
+        "grade": 3,
+        "reason": "Documented core skills and 3 years support mid-level role."
+      },
+      {
+        "job_id": "J05-senior",
+        "grade": 0,
+        "reason": "Below 5-year minimum and no leadership evidence."
+      },
+      {
+        "job_id": "J06-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J06-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P05-lead",
+    "labels": [
+      {
+        "job_id": "J05-junior",
+        "grade": 2,
+        "reason": "Core skills support junior role; stated target is senior-level work."
+      },
+      {
+        "job_id": "J05-mid",
+        "grade": 3,
+        "reason": "Core skills and experience support mid-level work."
+      },
+      {
+        "job_id": "J05-senior",
+        "grade": 3,
+        "reason": "Core, preferred skills, experience and leadership support senior role."
+      },
+      {
+        "job_id": "J06-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J06-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P06-practitioner",
+    "labels": [
+      {
+        "job_id": "J06-junior",
+        "grade": 2,
+        "reason": "Core evidence supports junior work; stated target is mid-level."
+      },
+      {
+        "job_id": "J06-mid",
+        "grade": 3,
+        "reason": "Documented core skills and 3 years support mid-level role."
+      },
+      {
+        "job_id": "J06-senior",
+        "grade": 0,
+        "reason": "Below 5-year minimum and no leadership evidence."
+      },
+      {
+        "job_id": "J07-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J07-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P06-lead",
+    "labels": [
+      {
+        "job_id": "J06-junior",
+        "grade": 2,
+        "reason": "Core skills support junior role; stated target is senior-level work."
+      },
+      {
+        "job_id": "J06-mid",
+        "grade": 3,
+        "reason": "Core skills and experience support mid-level work."
+      },
+      {
+        "job_id": "J06-senior",
+        "grade": 3,
+        "reason": "Core, preferred skills, experience and leadership support senior role."
+      },
+      {
+        "job_id": "J07-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J07-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P07-practitioner",
+    "labels": [
+      {
+        "job_id": "J07-junior",
+        "grade": 2,
+        "reason": "Core evidence supports junior work; stated target is mid-level."
+      },
+      {
+        "job_id": "J07-mid",
+        "grade": 3,
+        "reason": "Documented core skills and 3 years support mid-level role."
+      },
+      {
+        "job_id": "J07-senior",
+        "grade": 0,
+        "reason": "Below 5-year minimum and no leadership evidence."
+      },
+      {
+        "job_id": "J08-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J08-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P07-lead",
+    "labels": [
+      {
+        "job_id": "J07-junior",
+        "grade": 2,
+        "reason": "Core skills support junior role; stated target is senior-level work."
+      },
+      {
+        "job_id": "J07-mid",
+        "grade": 3,
+        "reason": "Core skills and experience support mid-level work."
+      },
+      {
+        "job_id": "J07-senior",
+        "grade": 3,
+        "reason": "Core, preferred skills, experience and leadership support senior role."
+      },
+      {
+        "job_id": "J08-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J08-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P08-practitioner",
+    "labels": [
+      {
+        "job_id": "J08-junior",
+        "grade": 2,
+        "reason": "Core evidence supports junior work; stated target is mid-level."
+      },
+      {
+        "job_id": "J08-mid",
+        "grade": 3,
+        "reason": "Documented core skills and 3 years support mid-level role."
+      },
+      {
+        "job_id": "J08-senior",
+        "grade": 0,
+        "reason": "Below 5-year minimum and no leadership evidence."
+      },
+      {
+        "job_id": "J09-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J09-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P08-lead",
+    "labels": [
+      {
+        "job_id": "J08-junior",
+        "grade": 2,
+        "reason": "Core skills support junior role; stated target is senior-level work."
+      },
+      {
+        "job_id": "J08-mid",
+        "grade": 3,
+        "reason": "Core skills and experience support mid-level work."
+      },
+      {
+        "job_id": "J08-senior",
+        "grade": 3,
+        "reason": "Core, preferred skills, experience and leadership support senior role."
+      },
+      {
+        "job_id": "J09-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J09-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P09-practitioner",
+    "labels": [
+      {
+        "job_id": "J09-junior",
+        "grade": 2,
+        "reason": "Core evidence supports junior work; stated target is mid-level."
+      },
+      {
+        "job_id": "J09-mid",
+        "grade": 3,
+        "reason": "Documented core skills and 3 years support mid-level role."
+      },
+      {
+        "job_id": "J09-senior",
+        "grade": 0,
+        "reason": "Below 5-year minimum and no leadership evidence."
+      },
+      {
+        "job_id": "J10-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J10-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P09-lead",
+    "labels": [
+      {
+        "job_id": "J09-junior",
+        "grade": 2,
+        "reason": "Core skills support junior role; stated target is senior-level work."
+      },
+      {
+        "job_id": "J09-mid",
+        "grade": 3,
+        "reason": "Core skills and experience support mid-level work."
+      },
+      {
+        "job_id": "J09-senior",
+        "grade": 3,
+        "reason": "Core, preferred skills, experience and leadership support senior role."
+      },
+      {
+        "job_id": "J10-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J10-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P10-practitioner",
+    "labels": [
+      {
+        "job_id": "J10-junior",
+        "grade": 2,
+        "reason": "Core evidence supports junior work; stated target is mid-level."
+      },
+      {
+        "job_id": "J10-mid",
+        "grade": 3,
+        "reason": "Documented core skills and 3 years support mid-level role."
+      },
+      {
+        "job_id": "J10-senior",
+        "grade": 0,
+        "reason": "Below 5-year minimum and no leadership evidence."
+      },
+      {
+        "job_id": "J01-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J01-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  },
+  {
+    "profile_id": "P10-lead",
+    "labels": [
+      {
+        "job_id": "J10-junior",
+        "grade": 2,
+        "reason": "Core skills support junior role; stated target is senior-level work."
+      },
+      {
+        "job_id": "J10-mid",
+        "grade": 3,
+        "reason": "Core skills and experience support mid-level work."
+      },
+      {
+        "job_id": "J10-senior",
+        "grade": 3,
+        "reason": "Core, preferred skills, experience and leadership support senior role."
+      },
+      {
+        "job_id": "J01-junior",
+        "grade": 0,
+        "reason": "Different domain; full core competency not documented."
+      },
+      {
+        "job_id": "J01-mid",
+        "grade": 0,
+        "reason": "Different domain and incomplete core evidence."
+      }
+    ]
+  }
+]
