@@ -7,5 +7,7 @@ payload=json.dumps(run(),separators=(',',':'),ensure_ascii=False).replace('<','\
 page=(ROOT/'website/template.html').read_text(encoding='utf-8').replace('__BENCHMARK_DATA__',payload)
 (ROOT/'docs').mkdir(exist_ok=True)
 (ROOT/'docs/index.html').write_text(page,encoding='utf-8')
+(ROOT/'docs/web').mkdir(exist_ok=True)
+(ROOT/'docs/web/index.html').write_text(page,encoding='utf-8')
 (ROOT/'docs/.nojekyll').touch()
 print('Built docs/index.html')
